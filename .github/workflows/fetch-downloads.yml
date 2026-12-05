@@ -18,12 +18,18 @@ jobs:
       - name: Fetch download counts
         run: |
           pkgs="ons,boe,hmrc,obr,ukhousing,fred,readnoaa,readecb,readaec,ato,aemo,cer,readoecd,readimf,comtrade,carbondata,aieconindex,nowcast,inflationkit,inflateR,mpshock,yieldcurves,debtkit,greenbook,magentabook,climatekit,inequality,predictset,ivcheck,evaluatellm"
-          curl -s "https://cranlogs.r-pkg.org/downloads/total/last-month/${pkgs}" > downloads.json
-          cat downloads.json
+          echo "=== LAST MONTH ===" 
+          curl -s "https://cranlogs.r-pkg.org/downloads/total/last-month/${pkgs}" > downloads_monthly.json
+          cat downloads_monthly.json
+          echo ""
+          echo "=== YTD 2026 ==="
+          curl -s "https://cranlogs.r-pkg.org/downloads/total/2026-01-01:2026-12-04/${pkgs}" > downloads_ytd.json
+          cat downloads_ytd.json
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add downloads.json
-          git commit -m "Update download counts" || echo "No changes"
+          git add downloads_monthly.json downloads_ytd.json
+          git rm -f downloads.json 2>/dev/null || true
+          git commit -m "Update download counts with YTD" || echo "No changes"
           git push
