@@ -49,5 +49,3 @@ See below for my projects for accessing economic data and applied research.
 #### Products
 
 [**econprofile.com**](https://econprofile.com) : Economic profiles for 391 UK local authorities. Interactive maps, IO impact calculator, compare tool.
-
-[**Macroeconomics with R**](https://macrowithr.com) : 14-chapter applied macro textbook. UK, European, and international data. Uses the packages above.
