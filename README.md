@@ -20,6 +20,7 @@ See below for my projects for accessing economic data and applied research.
 | [**readecb**](https://github.com/charlescoverdale/readecb) | European Central Bank | [![CRAN](https://www.r-pkg.org/badges/version/readecb)](https://CRAN.R-project.org/package=readecb) | [![Downloads](https://cranlogs.r-pkg.org/badges/readecb)](https://CRAN.R-project.org/package=readecb) |
 | [**readaec**](https://github.com/charlescoverdale/readaec) | Australian Electoral Commission | [![CRAN](https://www.r-pkg.org/badges/version/readaec)](https://CRAN.R-project.org/package=readaec) | [![Downloads](https://cranlogs.r-pkg.org/badges/readaec)](https://CRAN.R-project.org/package=readaec) |
 | [**ato**](https://github.com/charlescoverdale/ato) | Australian Taxation Office | [![CRAN](https://www.r-pkg.org/badges/version/ato)](https://CRAN.R-project.org/package=ato) | [![Downloads](https://cranlogs.r-pkg.org/badges/ato)](https://CRAN.R-project.org/package=ato) |
+| [**ausbudget**](https://github.com/charlescoverdale/ausbudget) | Australian Commonwealth Budget |  |  |
 | [**aemo**](https://github.com/charlescoverdale/aemo) | Australian Energy Market Operator | [![CRAN](https://www.r-pkg.org/badges/version/aemo)](https://CRAN.R-project.org/package=aemo) | [![Downloads](https://cranlogs.r-pkg.org/badges/aemo)](https://CRAN.R-project.org/package=aemo) |
 | [**cer**](https://github.com/charlescoverdale/cer) | Australian Clean Energy Regulator | [![CRAN](https://www.r-pkg.org/badges/version/cer)](https://CRAN.R-project.org/package=cer) | [![Downloads](https://cranlogs.r-pkg.org/badges/cer)](https://CRAN.R-project.org/package=cer) |
 | [**readoecd**](https://github.com/charlescoverdale/readoecd) | OECD | [![CRAN](https://www.r-pkg.org/badges/version/readoecd)](https://CRAN.R-project.org/package=readoecd) | [![Downloads](https://cranlogs.r-pkg.org/badges/readoecd)](https://CRAN.R-project.org/package=readoecd) |
@@ -45,6 +46,7 @@ See below for my projects for accessing economic data and applied research.
 | [**predictset**](https://github.com/charlescoverdale/predictset) | Conformal prediction | [![CRAN](https://www.r-pkg.org/badges/version/predictset)](https://CRAN.R-project.org/package=predictset) | [![Downloads](https://cranlogs.r-pkg.org/badges/predictset)](https://CRAN.R-project.org/package=predictset) |
 | [**ivcheck**](https://github.com/charlescoverdale/ivcheck) | Instrumental variable tests | [![CRAN](https://www.r-pkg.org/badges/version/ivcheck)](https://CRAN.R-project.org/package=ivcheck) | [![Downloads](https://cranlogs.r-pkg.org/badges/ivcheck)](https://CRAN.R-project.org/package=ivcheck) |
 | [**evaluatellm**](https://github.com/charlescoverdale/evaluatellm) | Language model evaluation statistics | [![CRAN](https://www.r-pkg.org/badges/version/evaluatellm)](https://CRAN.R-project.org/package=evaluatellm) | [![Downloads](https://cranlogs.r-pkg.org/badges/evaluatellm)](https://CRAN.R-project.org/package=evaluatellm) |
+| [**scrutineer**](https://github.com/charlescoverdale/scrutineer) | Australian election preference flows |  |  |
 
 #### Products
 
