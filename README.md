@@ -4,7 +4,7 @@ I'm an economist based in London with interests in climate, macroeconomics, and 
 
 See below for my projects for accessing economic data and applied research.
 
-The GitHub versions are ahead of CRAN for now. They hold corrections and new functions that the CRAN releases do not have yet, and new CRAN releases are planned for early 2027. Until then, please install from GitHub, for example `remotes::install_github("charlescoverdale/ons")`.
+Most of the packages below are on CRAN. Many are still experimental. The latest versions, with the most recent fixes, can be installed directly from my GitHub, for example `remotes::install_github("charlescoverdale/ons")`.
 
 ---
 
