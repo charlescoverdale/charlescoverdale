@@ -4,6 +4,8 @@ I'm an economist based in London with interests in climate, macroeconomics, and 
 
 See below for my projects for accessing economic data and applied research.
 
+The GitHub versions are ahead of CRAN for now. They hold corrections and new functions that the CRAN releases do not have yet, and new CRAN releases are planned for early 2027. Until then, please install from GitHub, for example `remotes::install_github("charlescoverdale/ons")`.
+
 ---
 
 #### Data access packages
@@ -17,7 +19,7 @@ See below for my projects for accessing economic data and applied research.
 | [**ukhousing**](https://github.com/charlescoverdale/ukhousing) | UK house prices, rents and planning | [![CRAN](https://www.r-pkg.org/badges/version/ukhousing)](https://CRAN.R-project.org/package=ukhousing) | [![Downloads](https://cranlogs.r-pkg.org/badges/ukhousing)](https://CRAN.R-project.org/package=ukhousing) |
 | [**readofgem**](https://github.com/charlescoverdale/readofgem) | Ofgem (GB energy regulator) |  |  |
 | [**fred**](https://github.com/charlescoverdale/fred) | US Federal Reserve (FRED) | [![CRAN](https://www.r-pkg.org/badges/version/fred)](https://CRAN.R-project.org/package=fred) | [![Downloads](https://cranlogs.r-pkg.org/badges/fred)](https://CRAN.R-project.org/package=fred) |
-| [**readnoaa**](https://github.com/charlescoverdale/readnoaa) | NOAA Climate and Tide Data | [![CRAN](https://www.r-pkg.org/badges/version/readnoaa)](https://CRAN.R-project.org/package=readnoaa) | [![Downloads](https://cranlogs.r-pkg.org/badges/readnoaa)](https://CRAN.R-project.org/package=readnoaa) |
+| [**readnoaa**](https://github.com/charlescoverdale/readnoaa) | NOAA climate data (and tides, on GitHub only for now) | [![CRAN](https://www.r-pkg.org/badges/version/readnoaa)](https://CRAN.R-project.org/package=readnoaa) | [![Downloads](https://cranlogs.r-pkg.org/badges/readnoaa)](https://CRAN.R-project.org/package=readnoaa) |
 | [**readecb**](https://github.com/charlescoverdale/readecb) | European Central Bank | [![CRAN](https://www.r-pkg.org/badges/version/readecb)](https://CRAN.R-project.org/package=readecb) | [![Downloads](https://cranlogs.r-pkg.org/badges/readecb)](https://CRAN.R-project.org/package=readecb) |
 | [**readaec**](https://github.com/charlescoverdale/readaec) | Australian Electoral Commission | [![CRAN](https://www.r-pkg.org/badges/version/readaec)](https://CRAN.R-project.org/package=readaec) | [![Downloads](https://cranlogs.r-pkg.org/badges/readaec)](https://CRAN.R-project.org/package=readaec) |
 | [**ato**](https://github.com/charlescoverdale/ato) | Australian Taxation Office | [![CRAN](https://www.r-pkg.org/badges/version/ato)](https://CRAN.R-project.org/package=ato) | [![Downloads](https://cranlogs.r-pkg.org/badges/ato)](https://CRAN.R-project.org/package=ato) |
