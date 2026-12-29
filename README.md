@@ -4,7 +4,7 @@ I'm an economist based in London with interests in climate, macroeconomics, and 
 
 See below for my projects for accessing economic data and applied research.
 
-Most of the packages below are on CRAN. Many are still experimental. The latest versions, with the most recent fixes, can be installed directly from my GitHub, for example `remotes::install_github("charlescoverdale/ons")`.
+Most of the packages below are on CRAN. Many are still experimental. The latest versions, with the most recent updates, can be installed directly from my GitHub.
 
 ---
 
